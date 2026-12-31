@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Sitemap: https://slametalbarkah.github.io/europe2/sitemapindex.xml
+Sitemap: https://slametalbarkah.github.io/europe2/sitemap.xml
+Sitemap: https://slametalbarkah.github.io/europe2/news-sitemap.xml
+Sitemap: https://slametalbarkah.github.io/europe2/image-sitemap.xml
+Sitemap: https://slametalbarkah.github.io/europe2/feed.xml

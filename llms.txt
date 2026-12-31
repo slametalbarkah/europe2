@@ -1,0 +1,12 @@
+# Global News Desk - Interactive News Portal
+> Hourly curated English technology, hardware, EV, gadgets, and business news directory (https://slametalbarkah.github.io/europe2).
+
+## Core Endpoints
+- [Home Catalog](https://slametalbarkah.github.io/europe2/index.html): Latest interactive news catalog
+- [HTML Sitemap](https://slametalbarkah.github.io/europe2/sitemap.html): Full flat directory of articles
+- [XML Sitemap](https://slametalbarkah.github.io/europe2/sitemapindex.xml): Master sitemap index
+- [News Sitemap](https://slametalbarkah.github.io/europe2/news-sitemap.xml): Last 1 hour / latest news feed
+- [RSS Feed](https://slametalbarkah.github.io/europe2/feed.xml): Main RSS 2.0 syndication
+- [JSON Feed](https://slametalbarkah.github.io/europe2/feed.json): JSON Feed 1.1 endpoint
+
+## Latest Articles

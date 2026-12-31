@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <atom:link rel="self" type="application/rss+xml" href="https://slametalbarkah.github.io/europe2/feed.xml"/>
+
+    <title>Global News Desk - Latest English News Feed</title>
+    <link>https://slametalbarkah.github.io/europe2/</link>
+    <description>Hourly curated English technology, automotive, and business news.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 31 Dec 2026 18:02:39 +0700</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 18:02:39 +0700</pubDate>
+    
+</channel>
+</rss>
